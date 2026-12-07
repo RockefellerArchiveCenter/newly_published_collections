@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.8](https://github.com/RockefellerArchiveCenter/newly_published_collections/compare/v1.0.7...v1.0.8) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([ac3b024](https://github.com/RockefellerArchiveCenter/newly_published_collections/commit/ac3b024f7b82775f0fa2f6505543094d8755b7fe))
+* **deps:** Scheduled dependency updates ([ac3b024](https://github.com/RockefellerArchiveCenter/newly_published_collections/commit/ac3b024f7b82775f0fa2f6505543094d8755b7fe))
+* **deps:** Scheduled dependency updates ([488912b](https://github.com/RockefellerArchiveCenter/newly_published_collections/commit/488912b5fed4ee51a2658a34f36f509d14ce85df))
+* **deps:** Scheduled dependency updates ([488912b](https://github.com/RockefellerArchiveCenter/newly_published_collections/commit/488912b5fed4ee51a2658a34f36f509d14ce85df))
+* **deps:** Scheduled dependency updates ([0f15392](https://github.com/RockefellerArchiveCenter/newly_published_collections/commit/0f15392e3f5da298a105cb2c0b4693f96461cedf))
+
 ## [1.0.7](https://github.com/RockefellerArchiveCenter/newly_published_collections/compare/v1.0.6...v1.0.7) (2026-11-19)
 
 
