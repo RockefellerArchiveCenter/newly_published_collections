@@ -4,15 +4,15 @@ attrs==26.1.0
     # via archivessnake
 boltons==26.2.0
     # via archivessnake
-boto3==1.43.123
+boto3==1.44.15
     # via -r requirements.in
-botocore==1.43.123
+botocore==1.44.15
     # via
     #   boto3
     #   s3transfer
-certifi==2026.10.23
+certifi==2026.11.20
     # via requests
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
 idna==3.20
     # via requests
@@ -24,7 +24,7 @@ more-itertools==11.2.1
     # via archivessnake
 python-dateutil==2.9.0.post0
     # via botocore
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via archivessnake
 rapidfuzz==3.14.6
     # via archivessnake
